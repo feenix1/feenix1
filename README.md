@@ -26,3 +26,25 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+## About Me
+I'm a student developer. I build system utilities, full stack apps, design UI/UX, and develop games. I typically collaborate on projects with others as part of Fractal Development.
+
+## Projects
+
+#### Working On
+- Custom Keyboard
+- Macropad
+- Render Engine
+- Patcher
+
+#### Apps
+- Electable
+- Grout
+- Integrand
+
+#### Games
+- Time To Impact
+- On The Lamb
+- Northwoods
+- Symbiont
