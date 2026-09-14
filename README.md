@@ -37,6 +37,7 @@ I'm a student developer. I build system utilities, full stack apps, design UI/UX
 - Macropad
 - Render Engine
 - Patcher
+- Rate My Professor OSU
 
 #### Apps
 - Electable
