@@ -55,7 +55,7 @@ A live virtual audio mixing application stack. This project relies on a custom k
 
 <details>
 <summary>Rate My Professor OSU</summary>
-A web extension that integrates Rate My Professor scores and pages into the Oregon State University class scheduler page. Already out for Chromium and Firefox, but I'm working on more robust name matching capabilities.
+A web extension that integrates Rate My Professor scores and pages into the Oregon State University class scheduler page. Already out for Chromium and Firefox, with robust name matching capabilities.
 </details>
 
 
