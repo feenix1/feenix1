@@ -40,7 +40,7 @@ It has an HHKB layout with hotswappable Kalih MX sockets. I'm designing the PCB 
 
 <details>
 <summary>Macropad</summary>
-A web/Rust desktop app that let's the user hook up a Novation Launchpad Mini MK2 (with support for other models in future) to various functions on their computer. I'm working on getting this to support key press emulation, soundboard functionality, and integration with apps like Discord and OBS. 
+A web/Rust desktop app that lets the user hook up a Novation Launchpad Mini MK2 (with support for other models in future) to various functions on their computer. I'm working on getting this to support key press emulation, soundboard functionality, and integration with apps like Discord and OBS. 
 </details>
 
 <details>
@@ -62,10 +62,12 @@ A web extension that integrates Rate My Professor scores and pages into the Oreg
 #### Apps
 <details>
 <summary>Electable</summary>
+Built for BeaverHacks 2026. An election information site built with React using news sites parsed with Gemini to show campaign spending and key political views for Congress candidates for every district in America. 
 </details>
 
 <details>
 <summary>Grout</summary>
+Built for QuackHacks 2025. A task scheduling app built with React Native, Expo Go, and Tamagui that uses previous completion times and semantic context to intelligently fill timeslots in your schedule with tasks to maximize productivity.  
 </details>
 
 <details>
